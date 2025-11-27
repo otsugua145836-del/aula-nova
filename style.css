@@ -1,0 +1,15 @@
+form{
+    width: 66%;
+}
+fieldset{DISPLAY: FLEX;
+    flex-direction: column;
+gap: 26px;
+padding: auto;
+}
+body{
+    width: 100%;
+height: 100dvh;
+display: flex;
+justify-content: center;
+align-items: center;
+}
